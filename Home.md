@@ -1,1 +1,1 @@
-Full documentation at: [Docs.pdf](https://github.com/rafugafu/canvastk/Docs.pdf).
+View the complete docs: [Docs.pdf](https://github.com/user-attachments/files/33066997/Docs.pdf).
