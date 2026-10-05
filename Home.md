@@ -1,0 +1,1 @@
+Full documentation at: [Docs.pdf](https://github.com/rafugafu/canvastk/Docs.pdf).
